@@ -573,20 +573,7 @@ scipy==1.17.1
 
 ---
 
-## 🎥 Video Explanation
-
-A 5–10 minute face + screen recording (`UL_PR1_<Name>_GRID.mp4`) walks through the live notebook
-and verbally explains:
-
-1. why scaling is required before distance-based clustering,
-2. how the elbow plot and silhouette score choose k,
-3. how to read a dendrogram and what Ward linkage minimises,
-4. what eps / min_samples control and what noise points mean,
-5. why the three algorithms agree or disagree,
-6. what each segment means for the mall's marketing team.
-
-<!-- 🔴 PASTE YOUR DRIVE / YOUTUBE VIDEO URL IN THE BADGE AT THE TOP AND HERE: -->
-🔗 **Video link:** *will be updated here after recording (Drive / YouTube, unlisted).*
+## 🎥 Video Explanation:- is on top buttons
 
 ---
 
